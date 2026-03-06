@@ -1,9 +1,8 @@
-import { Hono } from 'hono'
+import { Hono } from "hono";
+import { hooks } from "./routes/hooks";
 
-const app = new Hono()
+const app = new Hono();
 
-app.get('/', (c) => {
-  return c.text('Hello from cc-hook-server')
-})
+app.route("/hooks", hooks);
 
-export default app
+export default app;

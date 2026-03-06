@@ -8,12 +8,16 @@
     "dev": "bunx wrangler dev",
     "deploy": "bunx wrangler deploy",
     "typecheck": "bunx tsc --noEmit",
-    "cf-typegen": "bunx wrangler types"
+    "cf-typegen": "bunx wrangler types",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write ."
   },
   "dependencies": {
     "hono": "^4.7.2"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.4.6",
     "@cloudflare/workers-types": "^4.20260305.0",
     "typescript": "^5.8.2",
     "wrangler": "^4.5.0"
