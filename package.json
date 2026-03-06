@@ -2,6 +2,7 @@
   "name": "cc-hook-server",
   "version": "0.0.1",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "packageManager": "bun@1.2.0",
   "scripts": {
